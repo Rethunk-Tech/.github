@@ -7,7 +7,6 @@ Org defaults for Rethunk-Tech. `profile/README.md` is the public org page and th
 - `profile/README.md`: the org profile with its pinned repositories.
 - `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`: org-wide defaults.
 - `.github/workflows/ci.yml`: actionlint over the workflow files in this repo. Also CodeQL, dependency review and Scorecard.
-- `.doc-audit.json`: skips the HUMANS and AGENTS tier checks, which do not apply to a templates repo.
 - `lefthook.yml` and `.gitleaks.toml`: pre-commit secret scan.
 
 ## Verify
